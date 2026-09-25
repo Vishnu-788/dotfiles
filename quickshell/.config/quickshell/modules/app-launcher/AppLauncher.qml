@@ -37,14 +37,13 @@ PanelWindow {
 
     color: "transparent"
 
-    // Theme Colors 
-    property string primaryFont: FontFamily.jetBrains
-    property color colFg: Colors.colFg
-    property color colFgDim: Colors.colFgDim
-    property color colBg: Colors.colBg
-    property color colBgDim: Colors.colBgDim
-    property color accentFill: Colors.accentFill
-
+    // Theme Colors
+    readonly property string primaryFont: FontFamily.jetBrains
+    readonly property color colFg: Colors.colFg
+    readonly property color colFgDim: Colors.colFgDim
+    readonly property color colBg: Colors.colBg
+    readonly property color colBgDim: Colors.colBgDim
+    readonly property color accentFill: Colors.accentFill
 
     property string searchQuery: ""
     property int selectedIdx: 0
