@@ -4,10 +4,12 @@ import "modules/wifi"
 import "modules/power-panel"
 import "modules/app-launcher"
 import "modules/screenshot"
+import "modules/clipboard"
 
 ShellRoot {
     WifiPanel {}
     PowerPanel {}
     AppLauncher {}
     ScreenShot {}
+    Clipboard {}
 }
