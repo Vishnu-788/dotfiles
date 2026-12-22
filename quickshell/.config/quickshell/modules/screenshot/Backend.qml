@@ -6,29 +6,31 @@ import Quickshell.Io
 
 Singleton {
     id: root
+    readonly property string iconDir: "file://" + Quickshell.env("HOME") + "/dotfiles/assets/quickshell-icons/"
+
     property var options: [
         {
             id: 0,
             name: "Full Screen",
-            icon: "screenshot-fullscreen-symbolic",
+            icon: "screenshot-fullscreen-light.png",
             delay: 0
         },
         {
             id: 1,
             name: "Region",
-            icon: "screenshot-area-symbolic",
+            icon: "screenshot-snippet-light.png",
             delay: 0
         },
         {
             id: 2,
             name: "Full Screen - Delay(3s)",
-            icon: "screenshot-fullscreen-symbolic",
+            icon: "screenshot-fullscreen-light.png",
             delay: 3
         },
         {
             id: 3,
             name: "Region - Delay(3s)",
-            icon: "screenshot-area-symbolic",
+            icon: "screenshot-snippet-light.png",
             delay: 3
         }
     ]
@@ -37,17 +39,17 @@ Singleton {
         {
             id: 0,
             name: "Copy",
-            icon: "screenshot-fullscreen-symbolic"
+            icon: "copy-light.png"
         },
         {
             id: 1,
             name: "Save",
-            icon: "screenshot-area-symbolic"
+            icon: "save-light.png"
         },
         {
             id: 2,
             name: "Copy & Save",
-            icon: "screenshot-fullscreen-symbolic"
+            icon: "copy-save-light.png"
         },
     ]
 

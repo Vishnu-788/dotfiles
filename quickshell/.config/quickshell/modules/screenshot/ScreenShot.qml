@@ -54,6 +54,7 @@ PanelWindow {
     property int panelWidth: 440
 
     readonly property bool isCapturing: Backend.isCapturing
+    readonly property string iconDir: Backend.iconDir
 
     function toggle() {
         Backend.toggle();
@@ -234,18 +235,20 @@ PanelWindow {
                         spacing: 12
 
                         // Icon Bubble
+                        // Icon Bubble
                         Rectangle {
                             Layout.preferredWidth: 36
                             Layout.preferredHeight: 36
                             Layout.alignment: Qt.AlignVCenter
                             radius: 9
+                            color: "transparent" // removes the white background
 
                             Image {
                                 id: appIcon
                                 anchors.centerIn: parent
                                 width: 22
                                 height: 22
-                                source: modelData.icon !== "" ? "image://icon/" + modelData.icon : ""
+                                source: modelData.icon !== "" ? root.iconDir + modelData.icon : ""
                                 smooth: true
                                 mipmap: true
                             }
@@ -268,7 +271,6 @@ PanelWindow {
                                 }
                             }
                         }
-
                         Text {
                             Layout.fillWidth: true
                             Layout.alignment: Qt.AlignVCenter
@@ -346,18 +348,20 @@ PanelWindow {
                         spacing: 12
 
                         // Icon Bubble
+                        // Icon Bubble
                         Rectangle {
                             Layout.preferredWidth: 36
                             Layout.preferredHeight: 36
                             Layout.alignment: Qt.AlignVCenter
                             radius: 9
+                            color: "transparent" // removes the white background
 
                             Image {
                                 id: actionIcon
                                 anchors.centerIn: parent
                                 width: 22
                                 height: 22
-                                source: modelData.icon !== "" ? "image://icon/" + modelData.icon : ""
+                                source: modelData.icon !== "" ? root.iconDir + modelData.icon : ""
                                 smooth: true
                                 mipmap: true
                             }
@@ -380,7 +384,6 @@ PanelWindow {
                                 }
                             }
                         }
-
                         Text {
                             Layout.fillWidth: true
                             Layout.alignment: Qt.AlignVCenter
