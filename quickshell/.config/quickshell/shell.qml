@@ -5,6 +5,7 @@ import "modules/power-panel"
 import "modules/app-launcher"
 import "modules/screenshot"
 import "modules/clipboard"
+import "modules/notification"
 
 ShellRoot {
     WifiPanel {}
@@ -12,4 +13,6 @@ ShellRoot {
     AppLauncher {}
     ScreenShot {}
     Clipboard {}
+    Notifications {}
+    Battery {}
 }
