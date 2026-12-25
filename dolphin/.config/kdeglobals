@@ -157,10 +157,10 @@ widgetStyle=Darkly
 [KFileDialog Settings]
 Allow Expansion=true
 Automatically select filename extension=true
-Breadcrumb Navigation=true
-Decoration position=0
+Breadcrumb Navigation=false
+Decoration position=2
 Show Full Path=true
-Show Inline Previews=false
+Show Inline Previews=true
 Show Preview=false
 Show Speedbar=true
 Show hidden files=false
@@ -168,8 +168,8 @@ Sort by=Date
 Sort directories first=false
 Sort hidden files last=false
 Sort reversed=false
-Speedbar Width=168
-View Style=DetailTree
+Speedbar Width=217
+View Style=Simple
 
 [PreviewSettings]
 EnableRemoteFolderThumbnail=true
