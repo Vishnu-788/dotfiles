@@ -6,6 +6,7 @@ import "modules/app-launcher"
 import "modules/screenshot"
 import "modules/clipboard"
 import "modules/notification"
+import "modules/side-panel"
 import "modules/osd"
 
 ShellRoot {
@@ -16,5 +17,9 @@ ShellRoot {
     Clipboard {}
     Notifications {}
     Battery {}
+    SidePanel {
+        id: sidePanel
+    }
+    SleepReminder {}
     Osd {}
 }

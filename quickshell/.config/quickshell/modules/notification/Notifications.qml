@@ -16,7 +16,11 @@ Scope {
         actionsSupported: true
         bodySupported: true
         imageSupported: true
-        onNotification: n => n.tracked = true
+        onNotification: n => {
+            n.tracked = true;
+            if (!n.lastGeneration && !n.transient)
+                NotificationHistory.add(n);
+        }
     }
 
     PanelWindow {
@@ -206,6 +210,7 @@ Scope {
                                                 id: label
                                                 anchors.centerIn: parent
                                                 text: button.modelData.text
+                                                textFormat: Text.PlainText
                                                 color: Colors.colFg
                                                 font {
                                                     family: FontFamily.jetBrains
