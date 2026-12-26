@@ -14,7 +14,7 @@ ShellRoot {
     PowerPanel {}
     AppLauncher {}
     ScreenShot {}
-    Clipboard {}
+    ClipboardPanel {}
     Notifications {}
     Battery {}
     SidePanel {
