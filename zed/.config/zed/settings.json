@@ -3,7 +3,7 @@
 {
     // Appearance
     "icon_theme": "Material Icon Theme",
-    "theme": { "mode": "dark", "light": "One Light", "dark": "Aura Dark" },
+    "theme": { "mode": "dark", "light": "One Light", "dark": "Tokyo Night" },
     "ui_font_size": 16,
     "buffer_font_size": 15,
 
@@ -13,10 +13,19 @@
     "git_panel": { "dock": "left" },
     "agent": { "dock": "right" },
 
+    "toolbar": {
+        "breadcrumbs": true,
+        "quick_actions": false,
+    },
+
+    "title_bar": {
+        "show_menus": true,
+    },
+
     // Editing
     "tab_size": 4,
     "cursor_shape": "block",
-    "cursor_blink": true,
+    "cursor_blink": false,
     "cursor_animation": { "enabled": true },
     "format_on_save": "on",
     "autosave": "on_focus_change",
@@ -26,7 +35,7 @@
     "wrap_guides": [100, 120],
     "relative_line_numbers": "disabled",
     "inlay_hints": { "enabled": true },
-    "indent_guides": { "enabled": true, "coloring": "indent_aware" },
+    "indent_guides": { "enabled": false, "coloring": "indent_aware" },
     "tabs": { "git_status": true, "file_icons": true },
     "git": { "inline_blame": { "enabled": true } },
 

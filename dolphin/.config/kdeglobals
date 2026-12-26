@@ -155,7 +155,7 @@ frameContrast=0.2
 widgetStyle=Darkly
 
 [KFileDialog Settings]
-Allow Expansion=true
+Allow Expansion=false
 Automatically select filename extension=true
 Breadcrumb Navigation=false
 Decoration position=2
